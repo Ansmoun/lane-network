@@ -1,17 +1,22 @@
 # lane-network
 
-Monitor de red para [LaneTK](https://github.com/Ansmoun/lanetk).
-Forma parte del ecosistema del entorno [Lane](https://github.com/Ansmoun/lane)
-pero es autónomo.
+Monitor de red para [LaneTK](https://github.com/Ansmoun/LaneTK).
+Panel con tres sub-tabs:
 
-Incluye tres sub-tabs: conexión, registro de tráfico y redes disponibles.
+- **Conexión**: interfaz activa, anillo de RX, spark RX/TX, info y ping.
+- **Registro**: totales de tráfico hoy/semana/mes y por interfaz.
+- **Redes**: redes inalámbricas disponibles.
+
+Forma parte del ecosistema del entorno
+[Lane](https://github.com/Ansmoun/Lane) pero es autónomo: puede
+instalarse sin el entorno completo, siempre que LaneTK esté presente.
 
 ## Requisitos
 
 - LuaJIT
 - LaneTK en `/opt/lanetk` o clonado en `~/proyectos/lanetk`
 - Servidor X
-- `ip`, `iwgetid`, `nmcli` (opcional para redes inalámbricas)
+- `nmcli` o `iwgetid` (opcional, para redes inalámbricas)
 
 ## Instalación
 
@@ -26,6 +31,14 @@ sudo tools/install.sh
 ```sh
 /opt/lane-network/run app.lua
 ```
+
+O desde el working tree:
+
+```sh
+./run app.lua
+```
+
+La ventana se cierra con `Escape`.
 
 ## Licencia
 
